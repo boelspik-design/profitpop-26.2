@@ -1,0 +1,16 @@
+EASY INSTALL (no Java, no terminal)
+
+1. Make a free account at github.com
+2. Click "+" (top right) > New repository. Name it profitpop. Click Create repository.
+3. Click "uploading an existing file". Drag the CONTENTS of this folder in
+   (build.gradle, gradle.properties, settings.gradle, and the folders "src" and ".github").
+   Keep the folders as they are - do NOT flatten them.
+   (Hidden ".github" folder: on Mac press Cmd+Shift+. to show it; on Windows turn on "Hidden items".)
+   Click "Commit changes".
+4. Click the "Actions" tab. Wait ~3-5 minutes for the green check mark.
+5. Click the finished run, scroll to "Artifacts", download "profitpop-mod", unzip it.
+6. Put profitpop-1.0.0.jar in your mods folder (or drag it into Lunar Client's Fabric add-on window).
+   Fabric API for 26.2 is also needed in the mods folder.
+7. In game type /profit test
+
+If the build shows a red X, click it and send me the error text.
